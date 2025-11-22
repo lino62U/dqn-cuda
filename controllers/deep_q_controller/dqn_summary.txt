@@ -1,0 +1,6 @@
+Resumen Final DQN Anti-Atascamiento (Posición Inicial Fija):
+Total Steps: 3331
+Total Episodios: 0
+Tasa Éxito Global: 0.0%
+Promedio Steps por Episodio: 0.0
+Archivo Métricas: dqn_metrics.csv
